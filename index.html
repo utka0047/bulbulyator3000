@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pomodoro Timer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="app-header">
+      <h1>Pomodoro Timer</h1>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Переключить тему">🌙</button>
+    </header>
+
+    <div class="tabs" role="tablist">
+      <button class="tab active" id="tabPomodoro" type="button" role="tab">Pomodoro</button>
+      <button class="tab" id="tabFree" type="button" role="tab">Свободный таймер</button>
+    </div>
+
+    <section class="timer-card">
+      <p class="phase" id="phase">Работа</p>
+      <p class="display" id="display">25:00</p>
+      <p class="cycles" id="cycles">Циклов: 0</p>
+
+      <div class="controls">
+        <button class="btn primary" id="startBtn" type="button">Старт</button>
+        <button class="btn" id="pauseBtn" type="button">Пауза</button>
+        <button class="btn" id="resetBtn" type="button">Сброс</button>
+        <button class="btn" id="skipBtn" type="button">Пропустить фазу</button>
+      </div>
+    </section>
+
+    <section class="settings" id="settings">
+      <label>
+        Рабочий интервал, мин
+        <input type="number" id="workInput" min="1" max="60" value="25">
+      </label>
+      <label>
+        Короткий перерыв, мин
+        <input type="number" id="shortInput" min="1" max="30" value="5">
+      </label>
+      <label>
+        Длинный перерыв, мин
+        <input type="number" id="longInput" min="1" max="30" value="15">
+      </label>
+      <label>
+        Свободный таймер, мин
+        <input type="number" id="freeInput" min="1" max="180" value="10">
+      </label>
+    </section>
+
+    <footer class="author">
+      Выполнил: Вагапов Э. А., группа 418
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
